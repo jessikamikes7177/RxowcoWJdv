@@ -1,0 +1,19 @@
+import random
+
+answers = ["C#","Java","Python","Javascript","Swift"]
+print(random.choice(answers))
+
+for i in range(10):
+    num = random.randint(1,100)
+    if num % 2 == 0:
+        print(f"{num} is an even number")
+    else:
+        print(f"{num} is an odd number")
+
+names = ["Alice", "Bob", "Charlie", "David", "Eve"]
+selected_name = random.choice(names)
+print(f"The randomly selected name is: {selected_name}")
+
+colors = ["red", "blue", "green", "yellow", "orange"]
+shuffle_colors = random.sample(colors, len(colors))
+print(shuffle_colors)
